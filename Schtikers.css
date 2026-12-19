@@ -1,0 +1,60 @@
+h1 {
+    font-family: 'Indie Flower';
+    text-align: center ;
+}
+
+img {
+     display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body {
+    background-color: rgb(247, 208, 230);
+}
+
+.text {
+    font-family: 'Indie Flower';
+    font-size: x-large;
+}
+
+.pagestext {
+    font-family: 'Indie Flower';
+    font-size: x-large;
+    display: flex;
+    justify-content: space-between;
+}
+
+.stext {
+    font-family: 'Indie Flower';
+    font-size: medium;
+}
+
+.centertext {
+    font-family: 'Indie Flower';
+    text-align: center;
+}
+
+.customform {
+text-align: center;
+display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+a:link {
+    color: #000000
+}
+
+details {
+  border: 1px solid #aaaaaa;
+  border-radius: 4px;
+  padding: 0.5em 0.5em 0;
+}
+
+summary {
+  font-weight: bold;
+  margin: -0.5em -0.5em 0;
+  padding: 0.5em;
+}
